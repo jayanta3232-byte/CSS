@@ -1,0 +1,19 @@
+h2{
+    color: rgb(50, 50, 212);
+}
+
+h3{
+    color: darkviolet;
+}
+
+h4{
+    color: dodgerblue;
+}
+
+.myname{
+    color: maroon;
+}
+
+#myid{
+    color: orangered;
+}
